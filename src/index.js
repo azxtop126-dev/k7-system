@@ -35,3 +35,4 @@ process.on('unhandledRejection', (e) => console.error('[unhandledRejection]', e)
 process.on('uncaughtException', (e) => console.error('[uncaughtException]', e));
 
 client.login(process.env.TOKEN);
+require('http').createServer((_, res) => res.end('OK')).listen(process.env.PORT || 3000);
